@@ -6,6 +6,7 @@ Hi, I'm Pavani!
 - 🌱 Learning Web Development (Flask) & AI applications  
 - 🔐 Exploring Cybersecurity & Information Security concepts  
 - 💡 Passionate about building projects that solve real-world problems
+ 
  I'm a passionate IT student currently pursuing my Bachelor's degree in Information Technology.
  I love learning new technologies and building real-world projects that solve problems and improve user experience.
  I'm actively working on improving my skills in:
