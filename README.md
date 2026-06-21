@@ -4,7 +4,6 @@ Hi, I'm Pavani!
 🌟 About Me
 - 🎓 Currently pursuing B.Tech in Information Technology  
 - 🌱 Learning Web Development (Flask) & AI applications  
-- 🔐 Exploring Cybersecurity & Information Security concepts  
 - 💡 Passionate about building projects that solve real-world problems
  
  I'm a passionate IT student currently pursuing my Bachelor's degree in Information Technology.
