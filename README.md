@@ -1,6 +1,6 @@
 <!-- Top Banner -->
 <p align="center">
-  <img src="./assets/banner.png" alt="Header Banner" width="100%" />
+  <img src="./assets/banner.png" alt="5c9fb9c4af1187740c6a378143ef5be5ab47e24c" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm PavaniPatluri</h1>
