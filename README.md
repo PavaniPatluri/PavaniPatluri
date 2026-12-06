@@ -1,6 +1,6 @@
 <!-- Top Banner -->
 <p align="center">
-  <img src="./assets/banner.png" alt=" <img width="630" height="169" alt="Banner jpg" src="https://github.com/user-attachments/assets/64206dad-c470-4022-8e7c-88ff2262a005" /> "width="100%" />
+  <img src="./assets/banner.png" alt="Banner.jpg.jpeg" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm PavaniPatluri</h1>
